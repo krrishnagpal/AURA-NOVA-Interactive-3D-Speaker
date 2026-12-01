@@ -1,0 +1,10 @@
+AURA NOVA SPLINE INTERACTION NOTES
+
+Mouse response: Retro Loudspeaker group - Look At, target Cursor.
+Hover: speakercircle - Mouse Hover transition to Hover Glow.
+Colour: speakercircle - Mouse Down transition to Blue Mode, cyan #00CFFF.
+Feature: backpiecebutton - Mouse Down transition to Feature Reveal, ring scale enlarged.
+Environment: Sphere - Start event, Base State / Float Up transitions, continuous loop.
+CTA: Rectangle - Mouse Down transition targets backpiecebutton Feature Reveal.
+
+These notes document the user-configured Spline scene. The native scene remains hosted in Spline.

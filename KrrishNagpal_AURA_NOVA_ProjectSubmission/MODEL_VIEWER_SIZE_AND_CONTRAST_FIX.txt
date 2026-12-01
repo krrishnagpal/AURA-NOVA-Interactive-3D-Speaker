@@ -1,0 +1,6 @@
+MODEL VIEWER AND CONTRAST NOTES
+
+Published scene uses AURA NOVA Main Camera. User confirmed the speaker and floating sphere are visible.
+The public scene has a white background; heading and pale-purple body text have low contrast.
+Suggested future refinement: use darker heading and body colours, or set a dark scene background and update the Public URL.
+Companion index.html uses a dark branded wrapper while preserving the original embedded Spline scene.

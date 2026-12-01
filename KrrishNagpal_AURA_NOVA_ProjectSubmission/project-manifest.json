@@ -1,0 +1,18 @@
+{
+  "project": "AURA NOVA - Interactive 3D Speaker",
+  "student": "Krrish Nagpal",
+  "sap_id": "590016094",
+  "institution": "UPES",
+  "software": [
+    "Spline",
+    "HTML",
+    "CSS"
+  ],
+  "public_url": "https://my.spline.design/auranovainteractive3dspeaker-has76m6fq7rtBUGwFplYHKZa/",
+  "community_url": "https://app.spline.design/community/file/842359a0-f338-49ed-acfd-9e492759c4d4",
+  "source_model": "Retro Loudspeaker - third-party Spline model; creator attribution to verify",
+  "native_spline_file_included": false,
+  "screenshots": 6,
+  "video": "downloads/AURA_NOVA_Demo_Recording.mp4",
+  "presentation": "downloads/AURA_NOVA_Presentation.pdf"
+}
